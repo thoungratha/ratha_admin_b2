@@ -3,29 +3,17 @@ name: ratha_admin_b2
 services:
   admin:
     build:
-<<<<<<< HEAD
       context: .
       dockerfile: admin/Dockerfile
     container_name: na_system_b2_admin
-=======
-      context: ./admin
-      dockerfile: Dockerfile
-    container_name: ratha_admin_b2_admin
->>>>>>> 56649789023e1e313d28d3c3b2d8f90635e1bb57
     ports:
       - "8070:80"
 
   client:
     build:
-<<<<<<< HEAD
       context: .
       dockerfile: client/Dockerfile
     container_name: na_system_b2_client
-=======
-      context: ./client
-      dockerfile: Dockerfile
-    container_name: ratha_admin_b2_client
->>>>>>> 56649789023e1e313d28d3c3b2d8f90635e1bb57
     ports:
       - "8090:80"
 
