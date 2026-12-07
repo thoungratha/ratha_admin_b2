@@ -16,3 +16,11 @@ services:
     container_name: ratha_admin_b2_client
     ports:
       - "8090:80"
+
+
+  fastapi:
+    build:
+      context:  .
+      dockerfile: fastapi/Dockerfile
+    ports:
+      - "0571:8000"
